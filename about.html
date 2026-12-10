@@ -28,6 +28,29 @@
       <h2>Get in Touch</h2>
       <h3>Contact: 1234567890</h3>
       <p>Email: example@example.com</p>
+      
+      <form id="contact-form" novalidate>
+        <div>
+          <label for= "name"> Name (Required): </label>
+          <input type="text" id="name" name="name" aria-describedby="name-error" required>
+          <span id= "name-error" class="error-msg" role="alert"></span>
+        </div>
+        
+        <div>
+          <label for="email">Email (required):</label>
+          <input type="email" id="email" name="email" aria-describedby="email-error" required>
+          <span id="email-error" class="error-msg" role="alert"></span>
+        </div>
+        
+        <div>
+          <label for="message"> Message (required); </label>
+          <textarea id="message" name="message" aria-describedby= "message-error" required></textarea>
+          <span id="message-error" class="error-msg" role="alert"> </span>
+        </div>
+        <button type= "submit">Send Message</button>
+        
+      </form>
+      
     </section>
   </main>
 
