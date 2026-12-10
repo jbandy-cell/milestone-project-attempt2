@@ -1,49 +1,205 @@
+/*general page styling*/
 *{box-sizing: border-box;}
 body{
     font-family: Georgia, 'Times New Roman', Times, serif;
-    background-color: color-mix(in srgb, white 50%, rgb(66, 66, 66) 50%);
+    background-color: color-mix (in srgb, white 50%, rgb (66, 66, 66) 50%);
     color: blue;
     margin: 0;
-    padding: 24px;
+    padding: 24 px;
     line-height: 1.6;
 }
-/* element selector*/
+/* Header*/
 h1{
     color: #4c00ff;
-    background: linear-gradient(135deg,#01fcb1,#61daff);
+    background: color-mix (135 deg,#01fcb1,#61daff);
     text-align: center;
     padding: 28 px 20 px;
-    margin: 0 0 24px;
-    border:3px solid #000000;
-    border-radius: 14px;
-    text-shadow: 0 0 12px rgba(0, 217, 255, 0.397)
+    margin: 0 0 24 px;
+    border: 3 px solid #000000;
+    border-radius: 14 px;
+    text-shadow: 0 0 12 px rgba (0, 217, 255, 0.397)
 }
 h2{
-    color:63dfff;
-    margin: 0 0 12px;
+    color: #63dfff;
+    margin: 0 0 12 px;
 
 p{
-    margin: 12px 0;
+    margin: 12 px 0;
     line-height: 1.7;
 }
 }
 
-/*class selector*/
-.content-box {
-    background-color: linear-gradient(135deg,#01fcb1,#61daff);
-    color: #066df5;
-    margin: 20px 0;
-    padding: 20 px;
-    border: 2px solid #000000;
-    border-radius: 12px;
-    box-shadow: 0 0 14px rgba(250, 250, 250, 0.25);
+/*Navigation*/
+nav{
+    background-color: #013f79;
+    padding: 15px;
+    text-align: center;
 }
-/*ID selector*/
-#main-content{
-    background: linear-gradient(135deg,#01fcb1,#61daff);
-    color:#066df5;
-    margin: 24px 0;
-    padding: 24px;
-    border:3px solid #000000;
-    border-radius: 14px;
+
+nav ul{
+    list-style: armenian;
+    padding: 0;
+    margin: 0;
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav li{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a{
+    color: #00c3ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: hsl(219, 81%, 58%);
+}
+
+/*Main content*/
+
+main{
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 25px;
+}
+
+/*Section styling*/
+section{
+    background-color: linear-gradient(lch(12.18% 77.04 306.17), #2424b9);
+    margin: 25px 0;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 12px;
+    min-width: 0; 
+}
+
+/*section heading*/
+
+section h2{ 
+    color:#2424b9;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+}
+
+section h3{
+    color: hsl(209, 97%, 36%)
+}
+
+/*image*/
+
+img{
+    max-width: 100%;
+    height: auto;
+    border: 3px solid blue;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/*list*/
+section ul{
+    padding-left: 25px;
+}
+
+section li{ 
+    margin-bottom: 8px;
+}
+
+/*ID Selector*/
+#about{
+    border-top: 5px solid black;
+}
+
+/*footer*/
+
+footer{
+    background-color: hsl(244, 94%, 31%);
+    color: #b8ddff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 3px solid black;
+}
+
+/* Tablet responsive design*/
+@media screen and(max-width:900px) {
+    main{
+        gap: 15px;
+        padding: 15px;
+    }
+    section{
+        padding: 20px;
+    }
+    header h1{
+        font-size: 32px;
+    }
+}
+
+/*mobile responsive design*/
+@media screen and(max-width: 600px)
+{
+    main{
+        grid-template-columns: 1 fr;
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    section{
+        padding: 18px;
+    }
+    
+    header{
+        padding: 25px 15px;
+    }
+
+    header h1{
+        font-size: 27px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav li{
+        margin: 0;
+    }
+
+    body{
+        font-size: 14px;
+    }
+
+    footer{
+        padding: 15px;
+    }
+}
+
+/*responsive box model*/
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    overflox-x: hidden;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
 }
